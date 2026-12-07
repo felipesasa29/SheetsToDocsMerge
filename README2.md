@@ -23,7 +23,7 @@ of the `doMerge()` method according to the ID of your template Doc, and save it.
 * Then close and open the Sheet file, and you should see a new menu for the Sheet file, called `Merge`. From there, pick `Fill template`.
 
 * A new merged file will be created for you.
-
+TEST NEW COMMIT
 
 
 
